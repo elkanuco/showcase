@@ -13,7 +13,7 @@
 | [Risk-based four-eyes review](./RISK_BASED_4_EYES_REVIEW_MECHANISM.md) |
 | [Treasury](./TREASURY.md) |
 | [CALMS](./CALMS/README.md) |
-| [ISO 20022](./ISO%2020022/INTRO.md) |
-| [SWIFT](./swift/INTRO.md) |
+| [ISO 20022](./ISO%2020022/README.md) |
+| [SWIFT](./swift/README.md) |
 
-[Back to EIB](../INTRO.md)
+[Back to EIB](../README.md)

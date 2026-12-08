@@ -163,4 +163,4 @@ Equivalent to:
 MT202
 ```
 
-[Back to ISO 20022](./INTRO.md)
+[Back to ISO 20022](./README.md)

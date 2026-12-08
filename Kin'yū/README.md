@@ -5,5 +5,5 @@
 >
 >
 
-| [INTRO](./EIB/INTRO.md) |
+| [INTRO](./EIB/README.md) |
 |-------------------------|

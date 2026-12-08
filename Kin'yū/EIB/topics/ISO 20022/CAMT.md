@@ -493,4 +493,4 @@ CAMT = Cash visibility, statements, balances, notifications, and investigations
 
 For Treasury, Liquidity Management, and Cash Operations at the EIB, **CAMT.052, CAMT.053, and CAMT.054 are the three most critical messages because they provide the real-time and end-of-day view of cash positions and liquidity.**
 
-[Back to ISO 20022](./INTRO.md)
+[Back to ISO 20022](./README.md)
