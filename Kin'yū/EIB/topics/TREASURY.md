@@ -669,3 +669,5 @@ Payment that must settle before a fixed deadline.
 ```text
 Rule-based control preventing placements that violate risk, compliance, liquidity, or mandate requirements.
 ```
+
+[Back to topics](./README.md)

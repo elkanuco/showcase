@@ -1263,3 +1263,5 @@ In an EIB / Treasury Context a common hierarchy is:
    Confirm next-day continuity
 
 These account for the vast majority of reconciliation activities in large investment and development banks.
+
+[Back to topics](./README.md)

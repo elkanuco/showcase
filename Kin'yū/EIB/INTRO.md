@@ -206,3 +206,9 @@ The EIB creates value by:
 
 The European Investment Bank's core business is to provide **financing, guarantees, investment solutions, and advisory services** that enable high-impact investment projects.
 Through the EIB and EIF, the EIB Group supports infrastructure, climate action, innovation, digital transformation, and SME growth across Europe and globally. 
+
+
+| [Topics](./topics/README.md) |
+|------------------------------|
+
+[Back to Kin'yū](../README.md)

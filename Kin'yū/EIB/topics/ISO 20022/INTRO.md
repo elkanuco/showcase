@@ -270,3 +270,10 @@ camt.025  Acknowledgements and status responses
 ```
 
 These messages together provide the complete picture of **cash movements, account balances, liquidity monitoring, reconciliation, and payment processing** within a modern investment bank such as the EIB.
+
+| Topic |
+|-------|
+| [CAMT](./CAMT.md) |
+| [PACS](./PACS.md) |
+
+[Back to topics](../README.md)

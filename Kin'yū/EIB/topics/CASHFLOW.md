@@ -383,3 +383,5 @@ These forecasts are critical for maintaining financial stability.
 # Key Takeaway
 
 > Cash flow is the movement of cash into and out of an organization. At the EIB or any investment bank, cash flow management ensures that sufficient funds are available to finance projects, repay debt, maintain liquidity, support daily operations, and preserve market confidence.
+
+[Back to topics](./README.md)

@@ -197,3 +197,9 @@ SWIFT provides the secure messaging infrastructure that enables these internatio
 ## Summary
 
 A SWIFT movement is the exchange of standardized financial messages between banks through the SWIFT network. While SWIFT does not move money itself, it provides the secure communication channel that instructs banks how funds should be transferred and settled across domestic and international banking systems. 
+
+| Topic |
+|-------|
+| [Message types](./MESSAGE_TYPES.md) |
+
+[Back to topics](../README.md)

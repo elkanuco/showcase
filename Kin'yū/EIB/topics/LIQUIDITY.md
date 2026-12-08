@@ -274,3 +274,5 @@ Treasury acts as the financial engine that ensures the Bank can always meet its 
 # Key Takeaway
 
 > Liquidity is the ability of the EIB or any investment bank to access sufficient cash when needed. It is essential for funding projects, repaying debt, maintaining investor confidence, preserving credit ratings, and ensuring the institution can continue operating even during financial market disruptions.
+
+[Back to topics](./README.md)
